@@ -79,7 +79,7 @@ enable them on the device page under the disabled entities.
 | **Electricity price** | `awcp`, `awpl` | The current market price of a dynamic tariff in ct/kWh, with the charger's price list as the `prices` attribute. Disabled by default. |
 | **Charging duration** | `cdi`, `rbt` | Minutes of the current charge, or of the last one while no car charges. |
 | **Firmware** | `onv`, `fwv` | Shows the installed and the available firmware and installs an update from the charger. After a firmware change the entry reloads by itself, so entities the new firmware supports appear. |
-| **Car profile** | `ct` | The car profile the app offers. A value outside the list shows as unknown and is logged once, until the charger reports a known profile again. |
+| **Car profile** | `ct` | The car profile the app offers. An empty value, which some chargers report for the default, shows as Standard, as in the app. Any other value outside the list shows as unknown and is logged once, until the charger reports a known profile again. |
 
 ## Sensors (75)
 
