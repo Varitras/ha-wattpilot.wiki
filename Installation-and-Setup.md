@@ -27,10 +27,10 @@ left to enter. Discovery uses the charger's IPv4 address.
 To add it by hand: **Settings → Devices & Services → Add Integration →
 Fronius Wattpilot**.
 
-| Field | Value |
-| --- | --- |
-| Host | The charger's IPv4 address or host name. An IPv6 address goes in brackets, but works only if the charger has a routable one. |
-| Password | The charger password you use in the **Wattpilot.Solar** app, not your Wi-Fi or Fronius account password. |
+- **Host**: the charger's IPv4 address or host name. An IPv6 address goes in
+  brackets, but works only if the charger has a routable one.
+- **Password**: the charger password you use in the **Wattpilot.Solar** app,
+  not your Wi-Fi or Fronius account password.
 
 New installations name the device **Wattpilot**, so entity IDs read like
 `sensor.wattpilot_total_energy`; a second charger becomes **Wattpilot 2**.
@@ -52,9 +52,13 @@ New installations name the device **Wattpilot**, so entity IDs read like
 
 **Configure** on the entry offers one setting:
 
-| Option | Default | Range | What it does |
-| --- | --- | --- | --- |
-| Update interval (seconds) | 5 | 0 to 60 | Coalesces the charger's pushes: at most one update per entity per interval. `0` forwards every change immediately. This is not a polling interval, see [[How Data Updates]]. |
+| Option | Default | Range |
+| --- | --- | --- |
+| Update interval (seconds) | 5 | 0 to 60 |
+
+**Update interval** coalesces the charger's pushes: at most one update per
+entity per interval. `0` forwards every change immediately. This is not a
+polling interval, see [[How Data Updates]].
 
 Everything is configured through the UI; there is nothing to put in
 `configuration.yaml`.

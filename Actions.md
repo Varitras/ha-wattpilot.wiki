@@ -1,11 +1,16 @@
 # Actions
 
-| Action | Fields | What it does |
-| --- | --- | --- |
-| `wattpilot.set_next_trip` | `device_id`, `trigger_time` | Sets the departure time for Next Trip charging mode. `trigger_time` is a time of day, for example `"06:30:00"`. |
-| `wattpilot.set_goe_cloud` | `device_id`, `cloud_api` | Turns the charger's go-e cloud HTTP API on (`true`) or off (`false`). |
-| `wattpilot.disconnect_charger` | `device_id` | Closes the connection; entities stay unavailable until `wattpilot.reconnect_charger`, a reload of the entry or a restart of Home Assistant. |
-| `wattpilot.reconnect_charger` | `device_id` | Re-establishes the connection. |
+| Action | Fields |
+| --- | --- |
+| `wattpilot.set_next_trip` | `device_id`, `trigger_time` |
+| `wattpilot.set_goe_cloud` | `device_id`, `cloud_api` |
+| `wattpilot.disconnect_charger` | `device_id` |
+| `wattpilot.reconnect_charger` | `device_id` |
+
+- `wattpilot.set_next_trip`: Sets the departure time for Next Trip charging mode. `trigger_time` is a time of day, for example `"06:30:00"`.
+- `wattpilot.set_goe_cloud`: Turns the charger's go-e cloud HTTP API on (`true`) or off (`false`).
+- `wattpilot.disconnect_charger`: Closes the connection; entities stay unavailable until `wattpilot.reconnect_charger`, a reload of the entry or a restart of Home Assistant.
+- `wattpilot.reconnect_charger`: Re-establishes the connection.
 
 All fields are required. `device_id` is the charger's device in Home
 Assistant. A device that is not a loaded Wattpilot charger fails with
